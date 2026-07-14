@@ -1,0 +1,6 @@
+{
+  "name": "Ventas Toms",
+  "description": "Una curaduría de estilo y refinamiento en moda y ropa masculina contemporánea, presentando colecciones exclusivas de camisas, trajes, calzado y accesorios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
